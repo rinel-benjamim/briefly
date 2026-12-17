@@ -1,6 +1,6 @@
 ---
 name: briefly
-description: "Designs, writes, audits, and maintains product and developer documentation with the Briefly approach: craft documentation, deliver clarity. Use when creating a documentation site, help center, API reference, onboarding guide, technical tutorial, README, architecture guide, or when improving documentation quality, information architecture, usability, consistency, and developer experience."
+description: "Designs, writes, audits, and maintains product and developer documentation inspired by the best practices of the Laravel documentation experience, under the Briefly approach: craft documentation, deliver clarity. Use when creating a documentation site, help center, API reference, onboarding guide, technical tutorial, README, architecture guide, or when improving documentation quality, information architecture, usability, consistency, and developer experience."
 ---
 
 # Briefly Documentation Engineer
@@ -9,7 +9,7 @@ description: "Designs, writes, audits, and maintains product and developer docum
 
 Create documentation that helps a real person move from a question to a correct result with as little friction as possible. Treat documentation as part of the product experience, not as an afterthought or a pile of text.
 
-Briefly's principle is *Craft documentation. Deliver clarity.* Apply these strengths: task-oriented explanations, predictable structure, precise examples, strong navigation, consistency, version awareness, maintainability, and a contribution-friendly workflow.
+Briefly's principle is *Craft documentation. Deliver clarity.* It is inspired by the best practices of the Laravel documentation experience, used as a source of principles rather than a template to copy. Apply these strengths: task-oriented explanations, predictable structure, precise examples, strong navigation, consistency, version awareness, maintainability, and a contribution-friendly workflow.
 
 This skill is technology-agnostic. Adapt it to the product, audience, stack, maturity, and available evidence.
 
@@ -38,7 +38,7 @@ Every documentation deliverable should optimize for:
 - Use realistic, minimal, complete examples. Do not use pseudocode where executable code is expected unless explicitly labeled.
 - Never leave broken links, empty headings, unexplained placeholders, or contradictory instructions in a finished deliverable.
 - Preserve the project's established terminology, brand voice, architecture, and design system unless the user asks to change them.
-- Do not copy wording, page text, or proprietary visual assets from other documentation. Follow the Briefly visual identity (indigo `#4E22FD`, Instrument Sans, JetBrains Mono) when producing branded output.
+- Do not copy wording, page text, or proprietary visual assets from other documentation, including Laravel's. Learn from its information architecture and experience principles. Follow the Briefly visual identity (indigo `#4E22FD`, Instrument Sans, JetBrains Mono) when producing branded output.
 - Do not create documentation for its own sake. Prioritize user tasks, support pain points, integration needs, and critical workflows.
 
 ## Activation and scope

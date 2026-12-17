@@ -11,7 +11,7 @@
 
 Briefly é uma skill para agentes de IA que projeta, escreve, audita e mantém documentação de produto e de desenvolvedor: sites de documentação, help centers, referências de API, guias de início rápido, tutoriais e READMEs.
 
-A skill é agnóstica de tecnologia e parte de uma regra simples: nada de inventar funcionalidades, comandos ou comportamento. Tudo é verificado na fonte da verdade (código, schemas, testes, UI) ou marcado como desconhecido.
+Inspirada nas boas práticas da documentação do Laravel, a skill é agnóstica de tecnologia e parte de uma regra simples: nada de inventar funcionalidades, comandos ou comportamento. Tudo é verificado na fonte da verdade (código, schemas, testes, UI) ou marcado como desconhecido.
 
 ## Estrutura
 
@@ -28,6 +28,10 @@ Copie a pasta `briefly-skill/briefly` para o diretório de skills do seu agente 
 ```powershell
 Copy-Item -Recurse briefly-skill\briefly "$HOME\.claude\skills\briefly"
 ```
+
+## Licença
+
+MIT. Veja [LICENSE](LICENSE).
 
 ## Identidade visual
 
