@@ -1,8 +1,5 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="Briefly-Logo-Kit/Briefly-Logo-Kit/07-redes-sociais/briefly-readme-escuro-1280x320.png">
-    <img alt="Briefly" src="Briefly-Logo-Kit/Briefly-Logo-Kit/07-redes-sociais/briefly-readme-claro-1280x320.png" width="640">
-  </picture>
+  <img alt="Briefly" src="assets/briefly-symbol.png" width="128">
 </p>
 
 <p align="center"><strong>Craft documentation. Deliver clarity.</strong></p>

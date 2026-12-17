@@ -1,18 +1,12 @@
-# Publish only the skill, README and README banners
+# Publish only the skill, community files, and the README logo
 /*
 !/.gitignore
+!/.github/
 !/README.md
 !/LICENSE
 !/CONTRIBUTING.md
 !/CODE_OF_CONDUCT.md
 !/SECURITY.md
 !/CHANGELOG.md
-!/.github/
 !/briefly-skill/
-!/Briefly-Logo-Kit/
-/Briefly-Logo-Kit/*
-!/Briefly-Logo-Kit/Briefly-Logo-Kit/
-/Briefly-Logo-Kit/Briefly-Logo-Kit/*
-!/Briefly-Logo-Kit/Briefly-Logo-Kit/07-redes-sociais/
-/Briefly-Logo-Kit/Briefly-Logo-Kit/07-redes-sociais/*
-!/Briefly-Logo-Kit/Briefly-Logo-Kit/07-redes-sociais/briefly-readme-*.png
+!/assets/
