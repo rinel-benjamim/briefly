@@ -9,42 +9,41 @@
 
 # Briefly
 
-Briefly é uma skill para agentes de IA que projeta, escreve, audita e mantém documentação de produto e de desenvolvedor: sites de documentação, help centers, referências de API, guias de início rápido, tutoriais e READMEs.
+Briefly is a skill for AI agents that designs, writes, audits, and maintains product and developer documentation: documentation sites, help centers, API references, quickstarts, tutorials, and READMEs.
 
-Inspirada nas boas práticas da documentação do Laravel, a skill é agnóstica de tecnologia e parte de uma regra simples: nada de inventar funcionalidades, comandos ou comportamento. Tudo é verificado na fonte da verdade (código, schemas, testes, UI) ou marcado como desconhecido.
+Inspired by the best practices of the Laravel documentation experience, the skill is technology-agnostic and built on one simple rule: never invent features, commands, or behavior. Everything is verified against the source of truth (code, schemas, tests, UI) or marked as unknown.
 
-## Estrutura
+## Structure
 
-| Caminho | Conteúdo |
+| Path | Contents |
 | --- | --- |
-| [`briefly-skill/briefly/SKILL.md`](briefly-skill/briefly/SKILL.md) | A skill: missão, regras, fluxo de trabalho e definição de pronto. |
-| [`briefly-skill/briefly/references/page-templates.md`](briefly-skill/briefly/references/page-templates.md) | Modelos de página: guia, tutorial, conceito, referência e solução de problemas. |
-| [`briefly-skill/briefly/references/quality-checklist.md`](briefly-skill/briefly/references/quality-checklist.md) | Checklist final de revisão. |
+| [`briefly-skill/briefly/SKILL.md`](briefly-skill/briefly/SKILL.md) | The skill: mission, rules, workflow, and definition of done. |
+| [`briefly-skill/briefly/references/page-templates.md`](briefly-skill/briefly/references/page-templates.md) | Page templates: guide, tutorial, concept, reference, and troubleshooting. |
+| [`briefly-skill/briefly/references/quality-checklist.md`](briefly-skill/briefly/references/quality-checklist.md) | Final review checklist. |
 
-## Instalação
+## Installation
 
-Copie a pasta `briefly-skill/briefly` para o diretório de skills do seu agente (a skill é o arquivo `SKILL.md` mais a pasta `references/`). Para o Claude Code:
+Copy the `briefly-skill/briefly` folder into your agent's skills directory (the skill is the `SKILL.md` file plus the `references/` folder). For Claude Code:
 
 ```powershell
 Copy-Item -Recurse briefly-skill\briefly "$HOME\.claude\skills\briefly"
 ```
 
-## Licença
+## License
 
-MIT. Veja [LICENSE](LICENSE).
+MIT. See [LICENSE](LICENSE).
 
-## Identidade visual
+## Visual identity
 
-Cores e tipografia da marca. Fontes gratuitas no Google Fonts: Instrument Sans e JetBrains Mono.
+Brand colors and typography. Free fonts on Google Fonts: Instrument Sans and JetBrains Mono.
 
-| Cor | Hex |
+| Color | Hex |
 | --- | --- |
-| Tinta | `#0A0C14` |
-| Noite | `#1B0773` |
-| Índigo | `#4E22FD` |
-| Violeta | `#9455FD` |
-| Orquídea | `#D188FD` |
-| Névoa | `#ECE8FB` |
-| Papel | `#F9F9F9` |
-| Cinza | `#5B5D6B` |
-
+| Ink | `#0A0C14` |
+| Night | `#1B0773` |
+| Indigo | `#4E22FD` |
+| Violet | `#9455FD` |
+| Orchid | `#D188FD` |
+| Mist | `#ECE8FB` |
+| Paper | `#F9F9F9` |
+| Gray | `#5B5D6B` |
