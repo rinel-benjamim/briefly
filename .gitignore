@@ -3,6 +3,11 @@
 !/.gitignore
 !/README.md
 !/LICENSE
+!/CONTRIBUTING.md
+!/CODE_OF_CONDUCT.md
+!/SECURITY.md
+!/CHANGELOG.md
+!/.github/
 !/briefly-skill/
 !/Briefly-Logo-Kit/
 /Briefly-Logo-Kit/*

@@ -7,6 +7,8 @@
 
 <p align="center"><strong>Craft documentation. Deliver clarity.</strong></p>
 
+<p align="center"><a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-4E22FD"></a></p>
+
 # Briefly
 
 Briefly is a skill for AI agents that designs, writes, audits, and maintains product and developer documentation: documentation sites, help centers, API references, quickstarts, tutorials, and READMEs.
@@ -32,6 +34,10 @@ Copy-Item -Recurse briefly-skill\briefly "$HOME\.claude\skills\briefly"
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+## Contributing
+
+Contributions are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) and the [Code of Conduct](CODE_OF_CONDUCT.md) first. Report security issues as described in [SECURITY.md](SECURITY.md).
 
 ## Visual identity
 

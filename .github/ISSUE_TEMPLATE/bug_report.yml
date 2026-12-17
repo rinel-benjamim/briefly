@@ -1,0 +1,21 @@
+name: Bug report
+description: The skill produced wrong, vague, or inconsistent output
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Describe the output and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Prompt and context
+      description: The request you gave the agent and the project context, with secrets removed.
+  - type: input
+    id: agent
+    attributes:
+      label: Agent and model
+      placeholder: e.g. Claude Code, model name
