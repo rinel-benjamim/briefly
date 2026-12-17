@@ -1,0 +1,12 @@
+# Publish only the skill, README and README banners
+/*
+!/.gitignore
+!/README.md
+!/briefly-skill/
+!/Briefly-Logo-Kit/
+/Briefly-Logo-Kit/*
+!/Briefly-Logo-Kit/Briefly-Logo-Kit/
+/Briefly-Logo-Kit/Briefly-Logo-Kit/*
+!/Briefly-Logo-Kit/Briefly-Logo-Kit/07-redes-sociais/
+/Briefly-Logo-Kit/Briefly-Logo-Kit/07-redes-sociais/*
+!/Briefly-Logo-Kit/Briefly-Logo-Kit/07-redes-sociais/briefly-readme-*.png
